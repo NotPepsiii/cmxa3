@@ -39,6 +39,10 @@
     "Percynew": {
       "key": "ZS8KDAG1PmNgtcIT",
       "expire": "2030-01-01"
+    },
+    "pepsitv": {
+      "key": "EWOcSYZSSbltXRTP",
+      "expire": "2030-01-01"
     }
   }
 }
